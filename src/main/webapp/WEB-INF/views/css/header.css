@@ -1,0 +1,73 @@
+/* Reset cơ bản */
+* { margin: 0; padding: 0; box-box: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+.main-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+/* Logo */
+.logo-text { font-size: 24px; font-weight: bold; color: #333; text-decoration: none; }
+.highlight { color: #ff4757; }
+.logo a { text-decoration: none; }
+
+/* Menu */
+.nav-menu ul { display: flex; list-style: none; }
+.nav-menu ul li { margin: 0 15px; }
+.nav-menu ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: 0.3s;
+}
+.nav-menu ul li a:hover { color: #ff4757; }
+
+/* Search & Actions */
+.header-actions { display: flex; align-items: center; }
+
+.search-box {
+    display: flex;
+    background: #f1f2f6;
+    border-radius: 20px;
+    padding: 5px 15px;
+    margin-right: 20px;
+}
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    padding: 5px;
+}
+.search-box button { border: none; background: transparent; cursor: pointer; color: #777; }
+
+.action-item {
+    font-size: 20px;
+    color: #333;
+    margin-left: 20px;
+    position: relative;
+    text-decoration: none;
+}
+
+.badge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #ff4757;
+    color: white;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 50%;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="stylesheet" href="./css/header.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header th:fragment="header_fragment(name)" class="main-header">
+    <div class="container">
+        <div class="logo">
+            <a th:href="@{/}">
+                <span class="logo-text">SHOP<span class="highlight">AI</span></span>
+                <p th:text="${name}"></p>
+            </a>
+        </div>
+
+        <nav class="nav-menu">
+            <ul>
+                <li><a th:href="@{/}">Trang chủ</a></li>
+                <li><a th:href="@{/products}">Sản phẩm</a></li>
+                <li><a th:href="@{/about}">Giới thiệu</a></li>
+                <li><a th:href="@{/contact}">Liên hệ</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <div class="search-box">
+                <input type="text" placeholder="Tìm sản phẩm...">
+                <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <a th:href="@{/cart}" class="action-item">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="badge">0</span>
+            </a>
+            <a th:href="@{/profile}" class="action-item">
+                <i class="fa-solid fa-user"></i>
+            </a>
+        </div>
+    </div>
+</header>
+
+</body>
+</html>
